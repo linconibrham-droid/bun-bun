@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>I Miss You Bun Bun ❤️</title>
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #1b1b3a, #4a4e69);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Comic Sans MS', cursive;
+    color: white;
+  }
+
+  .scene {
+    text-align: center;
+    z-index: 2;
+    animation: fadeIn 2s ease;
+    background: rgba(0,0,0,0.35);
+    padding: 35px 45px;
+    border-radius: 30px;
+    box-shadow: 0 25px 45px rgba(0,0,0,0.5);
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  /* Kitten */
+  .kitten {
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+    animation: breathe 3s ease-in-out infinite, float 4s ease-in-out infinite;
+    filter: drop-shadow(0 0 15px rgba(255,255,255,0.3));
+    object-fit: cover;
+  }
+
+  @keyframes breathe {
+    0%, 100% { transform: scale(1) translateY(0); }
+    50% { transform: scale(1.05) translateY(-8px); }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+  }
+
+  .eyes {
+    font-size: 24px;
+    color: #9effff;
+    animation: blink 4s infinite;
+  }
+
+  @keyframes blink {
+    0%, 95%, 100% { opacity: 1; }
+    96%, 99% { opacity: 0; }
+  }
+
+  h1 {
+    margin: 10px 0;
+    color: #ffd166;
+  }
+
+  p {
+    font-size: 20px;
+    line-height: 1.6;
+  }
+
+  .highlight {
+    color: #ffafcc;
+    font-size: 24px;
+  }
+
+  .signature {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #ffd6ff;
+  }
+
+  /* Hearts */
+  .heart {
+    position: absolute;
+    color: #ff4d6d;
+    font-size: 20px;
+    animation: floatUp 6s linear infinite;
+  }
+
+  @keyframes floatUp {
+    0% { transform: translateY(100vh); opacity: 0; }
+    10% { opacity: 1; }
+    100% { transform: translateY(-10vh); opacity: 0; }
+  }
+
+  /* Paw hearts */
+  .paw {
+    position: absolute;
+    font-size: 18px;
+    animation: floatUp 7s linear infinite;
+    opacity: 0.8;
+  }
+
+  /* Snowflakes */
+  .snowflake {
+    position: absolute;
+    color: white;
+    font-size: 14px;
+    animation: snowFall linear infinite;
+    opacity: 0.8;
+  }
+
+  @keyframes snowFall {
+    from { transform: translateY(-10vh); }
+    to { transform: translateY(110vh); }
+  }
+
+  /* Flowers */
+  .flower {
+    position: absolute;
+    font-size: 18px;
+    animation: flowerFloat 7s linear infinite;
+    opacity: 0.9;
+  }
+
+  @keyframes flowerFloat {
+    0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+    10% { opacity: 1; }
+    100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+  }
+</style>
+</head>
+
+<body>
+
+<div class="scene">
+  <!-- Updated kitten image -->
+  <img class="kitten" src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=150&q=80" alt="Black kitten">
+
+  <div class="eyes">✦ ✦</div>
+
+  <h1>I Miss You Bun Bun ❤️</h1>
+
+  <p>
+    A little black kitten is missing you 🐾<br><br>
+    <span class="highlight">
+      I am so glad we met ❤️
+    </span><br><br>
+    I hope we get to see each other soon!
+  </p>
+
+  <div class="signature">
+    Love,<br>
+    <strong>PB ❤️</strong>
+  </div>
+</div>
+
+<script>
+  function createHeart() {
+    const e = document.createElement("div");
+    e.className = "heart";
+    e.innerHTML = "❤️";
+    e.style.left = Math.random() * 100 + "vw";
+    e.style.fontSize = (15 + Math.random() * 25) + "px";
+    e.style.animationDuration = (4 + Math.random() * 4) + "s";
+    document.body.appendChild(e);
+    setTimeout(() => e.remove(), 8000);
+  }
+
+  function createPaw() {
+    const p = document.createElement("div");
+    p.className = "paw";
+    p.innerHTML = "🐾";
+    p.style.left = Math.random() * 100 + "vw";
+    p.style.animationDuration = (5 + Math.random() * 4) + "s";
+    document.body.appendChild(p);
+    setTimeout(() => p.remove(), 9000);
+  }
+
+  function createSnowflake() {
+    const s = document.createElement("div");
+    s.className = "snowflake";
+    s.innerHTML = "❄️";
+    s.style.left = Math.random() * 100 + "vw";
+    s.style.fontSize = (10 + Math.random() * 15) + "px";
+    s.style.animationDuration = (5 + Math.random() * 5) + "s";
+    document.body.appendChild(s);
+    setTimeout(() => s.remove(), 10000);
+  }
+
+  function createFlower() {
+    const f = document.createElement("div");
+    f.className = "flower";
+    f.innerHTML = "🌸";
+    f.style.left = Math.random() * 100 + "vw";
+    f.style.fontSize = (15 + Math.random() * 25) + "px";
+    f.style.animationDuration = (5 + Math.random() * 5) + "s";
+    document.body.appendChild(f);
+    setTimeout(() => f.remove(), 9000);
+  }
+
+  setInterval(createHeart, 350);
+  setInterval(createPaw, 600);
+  setInterval(createSnowflake, 300);
+  setInterval(createFlower, 450);
+</script>
+
+</body>
+</html>
